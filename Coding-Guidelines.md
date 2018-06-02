@@ -2,7 +2,7 @@
 
 * 推荐使用 Visual Studio Code 搭配各路插件来编辑
 
-* 提交代码前用 ESlint 检查一下（现在进化为 commit 前触发检查钩子）
+* Commit 时触发检查钩子，试图 auto-fix 一下常见错误和统一代码样式，如果有无法 auto-fix 的问题，会阻扰此次 commit，并报错
 
 ![](https://ws3.sinaimg.cn/large/006tNc79gy1frwvk3jc00j31jg19otbx.jpg)
 
